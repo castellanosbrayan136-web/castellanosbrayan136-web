@@ -7,7 +7,6 @@
 <body>
     <main>
         <section>
-            <img src="Images/logotipoNuevo.png" alt="Logotipo Brayan C">
             <h1>Brayan Castellanos</h1>
             <p>Estudiante de Ingenieria de Sistemas en la Universidad Industrial de Santander</p>
         </section>
